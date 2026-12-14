@@ -28,6 +28,9 @@ app.use(cors({
         if (config.corsOrigins.includes(origin)) {
             return callback(null, true);
         }
+        if (/^https:\/\/split-?bro[\w-]*\.(vercel\.app|onrender\.com|netlify\.app)$/.test(origin)) {
+            return callback(null, true);
+        }
         return callback(new AppError(`Origin '${origin}' not allowed by CORS policy`, 403));
     },
     credentials: true,

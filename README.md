@@ -26,6 +26,7 @@
 
 ## Live Deployment
 
+- **Live Website (Frontend on Vercel):** https://splitbro-vert.vercel.app
 - **API Base URL:** https://split-bro-api.onrender.com
 - **Health Check:** https://split-bro-api.onrender.com/api/health
 
