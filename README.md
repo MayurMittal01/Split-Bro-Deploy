@@ -27,8 +27,8 @@
 ## Live Deployment
 
 - **Live Website (Frontend on Vercel):** https://splitbro-vert.vercel.app
-- **API Base URL:** https://split-bro-api.onrender.com
-- **Health Check:** https://split-bro-api.onrender.com/api/health
+- **API Base URL:** https://split-bro-deploy.onrender.com
+- **Health Check:** https://split-bro-deploy.onrender.com/api/health
 
 The backend is deployed on Render and connects to MongoDB. API endpoints can be tested using Postman or Thunder Client.
 
